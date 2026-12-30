@@ -1,0 +1,26 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.npm/
+.cache/
+dist/
+*.tsbuildinfo
+
+# Secrets and personal settings
+.env
+.env.*
+!.env.example
+.claude/settings.local.json
+
+# Rendered video (GitHub rejects files over 100 MB)
+EP01_Time_Perception/10_Exports/*.mp4
+EP01_Time_Perception/10_Exports/*.mov
+
+# Python and system files
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
